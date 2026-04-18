@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Грім та Грім</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h3>G&G</h3>
+    <nav>
+        <a href="#about">Про гурт</a>
+        <a href="#concerts">Концерти</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content container ">
+        <h1>Гурт «Грім та Грім»</h1>
+        <p class="hero-text">
+            «Грим та Грім» — це поєднання <span>потужних</span> гітарних рифів, чесних текстів і вибухової енергії сцени.
+            Ми граємо для тих, хто цінує живий звук, свободу та силу музики.
+        </p>
+        <p class="hero-text blue">
+            Наші концерти — це завжди контакт з залом, драйв і емоції.
+        </p>
+
+        <button class="btn-yellow" onclick="openPopup()">Замовити квиток</button>
+
+        <div id="popup" class="popup">
+            <div class="popup-content">
+                <span class="close" onclick="closePopup()">&times;</span>
+
+                <h2>Замовлення квитка</h2>
+
+                <form id="ticketForm">
+                    <input type="text" name="name" placeholder="Ім’я" required>
+
+                    <input type="email" name="email" placeholder="Email" required>
+
+                    <input type="number" name="tickets" placeholder="Кількість квитків" min="1" max="10" required>
+
+                    <input type="date" name="date" required>
+
+                    <button type="submit">Відправити</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="concerts " class="section">
+    <div class="table-wrap container">
+        <h2>Найближчі концерти</h2>
+        <table>
+            <tr class="color"><th>Місто / Заклад</th><th>К-сть місць</th><th>Дата і час</th><th></th></tr>
+            <tr><td>Київ — Docker-G Pub</td><td>250</td><td>25.10.2025, 19:00</td><td><button class="btn-red" onclick="openPopup()">Замовити квиток</button></td></tr>
+            <tr><td>Львів — FESTrepublic</td><td>400</td><td>01.11.2025, 20:00</td><td><button class="btn-red" onclick="openPopup()">Замовити квиток</button></td></tr>
+            <tr><td>Одеса — Зелен театр</td><td>700</td><td>09.11.2025, 19:30</td><td><button class="btn-red" onclick="openPopup()">Замовити квиток</button></td></tr>
+            <tr><td>Харків — ArtZavod</td><td>500</td><td>16.11.2025, 19:00</td><td><button class="btn-red" onclick="openPopup()">Замовити квиток</button></td></tr>
+        </table>
+    </div>
+</section>
+
+<section class="section container">
+    <h2>Учасники гурту</h2>
+    <div class="members">
+        <div class="card">
+            <img src="images/rabbit.png">
+            <p>Максим — гітара</p>
+        </div>
+        <div class="card">
+            <img src="images/gorula.png">
+            <p>Олена — вокал</p>
+        </div>
+        <div class="card">
+            <img src="images/men.png">
+            <p>Тарас — барабани</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="container about-wrapper">
+    <h2>Наша історія</h2>
+    <img class="photo_header" src="images/about.png">
+
+        <p>
+            «Грим та Грім» народився з бажання створювати музику, яка відчувається серцемю Ми почали у маленькій студії в цетрі Києва, де кожен акордб кожне слово було наповнене емоціями та переживаннями. Це було місце, де народжувались наші перші пісні, де ми вчились грати разом як єдиний організм. <p>За роки нашої діяльності ми виступили на десятках сцен, від невеликих клубів до великих фестивалів. Наша музика  це поєднання традиційного року з сучасними елементами, що робить її унікальною та впізнаною. Ми не боїмося експериментувати з звукомб додаючи електронні елементи або народні інструмети.</p><p>Кожен наш виступ - це не просто концерт,  а справжня подвя, де ми ділимося соєю  енергією з глядачами та створюємо неповторну атмосферу. Ми віримо,  що музика має силу обєднувати  людей, створювати спільноти та надихати на зміни.</p><p>Наш колектив складається  з доствідчених  музикантів, кожен з яких приносить свій унікальний стиль та баченняю Максим створює гітарні рифи, Олена зачаровує своїм вакалом, а Тарас тримає  ритм, який змущує сердця битися в унісон з музикою </p>
+
+</section>
+
+
+
+<section class="contact-section container">
+    <h2>Зв'яжись з нами</h2>
+    <p>Хочеш заказати виступ або маєш питання? Пиши!</p>
+    <div class="main-wrapper">
+
+        <form id="contactForm">
+            <!-- Рядок для Ім'я та Email -->
+            <div class="row">
+                <div class="field-wrapper">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="field-wrapper">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+            </div>
+
+            <!-- Повідомлення -->
+            <div class="field-wrapper">
+                <label for="msg">Повідомлення</label>
+                <textarea id="msg" rows="5" required placeholder="Розкажи про свої ідеї..."></textarea>
+            </div>
+
+            <button type="submit">Відправити</button>
+        </form>
+        <div class="contact-map">
+
+
+            <div class="map-box">
+                <h3>Наше місцезнаходження</h3>
+                <div class="map-placeholder">
+
+                        <iframe src="https://google.maop" width="600" height="400"></iframe>.
+
+                </div>
+            </div>
+        </div>
+
+            </iframe>
+        </div>
+    </div>
+</section>
+
+
+
+
+<footer>
+    <p>© 2025 Грим та Грім</p>
+</footer>
+
+
+<!-- POPUP -->
+
+<script src="main.js" defer></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+s
